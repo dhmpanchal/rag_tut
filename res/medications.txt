@@ -1,0 +1,147 @@
+ 'answer': '**Active medications (as of the most recent date in the record –     8     April     2025)**  \n\n     
+ Medication      
+ Dose / Form (as recorded)      
+ Start date      
+ End date (if any)      
+ Current status      
+\n     
+------------     
+---------------------------     
+------------     
+-------------------     
+----------------     
+\n     
+ **Sertraline     50     mg tablets**      
+ One tablet daily      
+ 7     Oct     2024      
+ – (still ongoing)      
+ Active      
+\n     
+ **Sertraline     50     mg tablets**      
+ One tablet daily      
+ 18     Feb     2025      
+ –      
+ Active      
+\n     
+ **Sertraline     50     mg tablets**      
+ One tablet daily      
+ 8     Apr     2025      
+ –      
+ Active      
+\n     
+ **Cyclizine     50     mg tablets**      
+ 1     tablet three times daily (or twice daily from 11     Apr     2025)      
+ 10     Mar     2025      
+ –      
+ Active      
+\n     
+ **Cyclizine     50     mg tablets**      
+ 1     tablet three times daily (prescribed on 14     Mar     2025)      
+ 14     Mar     2025      
+ –      
+ Active      
+\n     
+ **Cyclizine     50     mg tablets**      
+ 1     tablet twice daily (prescribed on 11     Apr     2025)      
+ 11     Apr     2025      
+ –      
+ Active      
+\n     
+ **Ensure     Compact     Starter     Pack     liquid**      
+ One daily (as per dietician advice)      
+ 12     Sep     2024      
+ – (no end date recorded)      
+ Active      
+\n     
+ **Gaviscon     Advance     oral     suspension     peppermint**      
+ One‑or‑two     5     ml spoonfuls after meals and at bedtime      
+ 23     Jul     2024      
+ – (no end date recorded)      
+ Active      
+\n     
+ **Lansoprazole     30     mg gastro‑resistant capsules**      
+ One capsule once daily      
+ 10     Mar     2025      
+ –      
+ Active      
+\n     
+ **Dioralyte oral powder sachets (blackcurrant)**      
+ One sachet as needed      
+ 10     Mar     2025      
+ –      
+ Active      
+\n\n### How this list was derived\n1. **Extracted every medication entry** from the supplied clinical record, noting the start date, any explicit end date, and the “A” (Acute) or “H” (Hospital) flag.\n2. **Assumed the current reference date** is the latest entry in the record (8     April     2025).\n3. **Applied date logic**: a medication is *active* if its start date is on or before the current date and it either has no end date or its end date is on or after the current date.\n4. **Filtered out discontinued courses** (e.g., medications that ended early on 30     Sep     2024, 5     Oct     2024, 28     Oct     2024, 11     Nov     2024, 24     Dec     2024, etc.).\n5. **Compiled the remaining items** into the table above.\n\nThus, the patient’s currently active medication regimen consists of the ten items listed.',
+ 'answer': '**Active medications (as of the most recent date in the record –     8     April     2025)**  \n\n     
+ Medication      
+ Dose / Form (as recorded)      
+ Start date      
+ End date (if any)      
+ Current status      
+\n     
+------------     
+---------------------------     
+------------     
+-------------------     
+----------------     
+\n     
+ **Sertraline     50     mg tablets**      
+ One tablet daily      
+ 7     Oct     2024      
+ – (still ongoing)      
+ Active      
+\n     
+ **Sertraline     50     mg tablets**      
+ One tablet daily      
+ 18     Feb     2025      
+ –      
+ Active      
+\n     
+ **Sertraline     50     mg tablets**      
+ One tablet daily      
+ 8     Apr     2025      
+ –      
+ Active      
+\n     
+ **Cyclizine     50     mg tablets**      
+ 1     tablet three times daily (or twice daily from 11     Apr     2025)      
+ 10     Mar     2025      
+ –      
+ Active      
+\n     
+ **Cyclizine     50     mg tablets**      
+ 1     tablet three times daily (prescribed on 14     Mar     2025)      
+ 14     Mar     2025      
+ –      
+ Active      
+\n     
+ **Cyclizine     50     mg tablets**      
+ 1     tablet twice daily (prescribed on 11     Apr     2025)      
+ 11     Apr     2025      
+ –      
+ Active      
+\n     
+ **Ensure     Compact     Starter     Pack     liquid**      
+ One daily (as per dietician advice)      
+ 12     Sep     2024      
+ – (no end date recorded)      
+ Active      
+\n     
+ **Gaviscon     Advance     oral     suspension     peppermint**      
+ One‑or‑two     5     ml spoonfuls after meals and at bedtime      
+ 23     Jul     2024      
+ – (no end date recorded)      
+ Active      
+\n     
+ **Lansoprazole     30     mg gastro‑resistant capsules**      
+ One capsule once daily      
+ 10     Mar     2025      
+ –      
+ Active      
+\n     
+ **Dioralyte oral powder sachets (blackcurrant)**      
+ One sachet as needed      
+ 10     Mar     2025      
+ –      
+ Active      
+\n\n### How this list was derived\n1. **Extracted every medication entry** from the supplied clinical record, noting the start date, any explicit end date, and the “A” (Acute) or “H” (Hospital) flag.\n2. **Assumed the current reference date** is the latest entry in the record (8     April     2025).\n3. **Applied date logic**: a medication is *active* if its start date is on or before the current date and it either has no end date or its end date is on or after the current date.\n4. **Filtered out discontinued courses** (e.g., medications that ended early on 30     Sep     2024, 5     Oct     2024, 28     Oct     2024, 11     Nov     2024, 24     Dec     2024, etc.).\n5. **Compiled the remaining items** into the table above.\n\nThus, the patient’s currently active medication regimen consists of the ten items listed.',
+ 'needs_retrieval': True}

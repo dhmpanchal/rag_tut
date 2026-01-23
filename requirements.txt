@@ -10,3 +10,9 @@ langchain-groq
 python-dotenv
 typesense
 langchain-huggingface
+langchain_openai
+langgraph
+langchain-google-genai
+langchain-google-vertexai
+ipython
+json-repair
